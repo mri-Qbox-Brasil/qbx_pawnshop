@@ -3,7 +3,7 @@ game 'gta5'
 
 description 'QBX_Pawnshop'
 repository 'https://github.com/Qbox-project/qbx_pawnshop'
-version '1.0.0'
+version '1.0.1'
 
 shared_scripts {
     '@ox_lib/init.lua',
